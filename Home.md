@@ -16,8 +16,8 @@ Please use the [GitHub Issues](https://github.com/0xHiteshPatel/appsvcs_integrat
 ### Index
 
  - [Design Methodology/Goals](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/wiki/Design-Methodology-Goals)
-  - [iApp Basics & Constraints](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/wiki/iApp-Basics-&-Constraints)
-  - [Versioning](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/wiki/Versioning)
+  - [iApp Basics & Constraints](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/wiki/Design-Methodology-&-Goals#iapp-basics--constraints)
+  - [Versioning](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/wiki/Design-Methodology-&-Goals#versioning)
  - Supported Modes
  - Installation
   - Standalone (BIG-IP only)
