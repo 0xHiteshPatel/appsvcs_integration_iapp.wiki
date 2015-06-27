@@ -15,7 +15,9 @@ Please use the [GitHub Issues](https://github.com/0xHiteshPatel/appsvcs_integrat
 
 ### Index
 
- - Design Methodology/Goals
+ - [Design Methodology/Goals](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/wiki/Design-Methodology-Goals)
+ - iApp Basics
+ - Versioning
  - Supported Modes
  - Installation
   - Standalone (BIG-IP only)
