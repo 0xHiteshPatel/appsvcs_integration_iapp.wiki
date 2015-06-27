@@ -9,7 +9,7 @@ The high level goals for this project are as follows:
 
 ## iApp Basics & Constraints
 
-### For full documentation on iApp's please refer to the [F5 DevCentral iApp Wiki](https://devcentral.f5.com/wiki/iApp.HomePage.ashx).  This documentation is limited to explaining how we utilize the iApp infrastructure with this particular project.
+**For full documentation on iApp's please refer to the [F5 DevCentral iApp Wiki](https://devcentral.f5.com/wiki/iApp.HomePage.ashx).  This documentation is limited to explaining how we utilize the iApp infrastructure with this particular project.**
 
 ### Basic Terms
  - iApp template: A file (.tmpl extension) that contains the [tmsh](https://devcentral.f5.com/wiki/TMSH.HomePage.ashx) importable definition of an iApp.  The template contains the implementation and presentation layers along with other settings
