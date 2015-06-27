@@ -48,17 +48,17 @@ To integrate in the most flexible manner with third-party system we have to impl
 
 Additionally we have to also create a unique object name for the template that is used within BIG-IP and BIG-IQ while maintaining support for previous versions of the template.
 
->Assuming the following:
->implementation_major = 0.1
->implementation_minor = 002
->presentation_rev     = 003
+Assuming the following:  
+- implementation_major = **0.1**
+- implementation_minor = **002**
+- presentation_rev     = **003**
 
->We substitute into this format:
->Template Version: `v<implementation_major>(<implementation_minor)_<presentation_rev>`
->BIG-IP/IQ Template Name: appsvcs_implementation_v<implementation_major>_<presentation_rev>
+We substitute into this format:  
+- Template Version: **v\<implementation_major\>(\<implementation_minor\>)_\<presentation_rev\>**
+- BIG-IP/IQ Template Name: **appsvcs_implementation_v\<implementation_major\>_\<presentation_rev\>**
 
->Resulting in:
->Template Version: `v0.1(002)_003`
->BIG-IP/IQ Template Name: appsvcs_implementation_v0.1_003
+Resulting in:  
+- Template Version: **v0.1(002)_003** 
+- BIG-IP/IQ Template Name: **appsvcs_implementation_v0.1_003**
 
 While this scheme is somewhat complex, we have little choice in the matter, because most northbound integrations require that we maintain a consistent copy of the template for each service deployment instance throughout the entire automation/orchestration stack.  This versioning system allows use to maintain full compatibility for existing service deployment, while still providing a mechanism to deploy new/hotfix versions of the template without service impacting outages at the data plane layer for existing service deployments.  
