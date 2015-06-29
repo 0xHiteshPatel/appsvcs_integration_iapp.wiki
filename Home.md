@@ -9,7 +9,7 @@ The iApp supports multiple modes of operation:
  - **[released]** Cisco APIC: Used to automate L4-7 Service Graphs from [Cisco Systems APIC Controller](http://www.cisco.com/c/en/us/products/cloud-systems-management/application-policy-infrastructure-controller-apic/index.html)
  - **[pending]** VMware NSX: Used to automate L4-7 Service Insertion from [VMware NSX](http://www.vmware.com/products/nsx)
 
-This repository utilizes GitFlow.  As a result of this the most up to date code lives in the [develop](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/tree/develop) branch.  As the template matures and end-to-end testing is completed new releases will be branched into a specific release and merged into the [master](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/tree/master)
+This repository utilizes GitFlow.  As a result of this the most up to date code lives in the [develop](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/tree/develop) branch.  As the template matures and end-to-end testing is completed new releases will be branched into a specific release and merged into the [master](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/tree/master) branch.
 
 Please use the [GitHub Issues](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/issues) to report any bugs or feature requests.  While the principle contributors at this time are employed by F5 Networks, this does not imply any official support by F5 Networks.  
 
