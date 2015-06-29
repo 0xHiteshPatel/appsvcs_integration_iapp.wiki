@@ -23,5 +23,5 @@ Please use the [GitHub Issues](https://github.com/0xHiteshPatel/appsvcs_integrat
   - Standalone (BIG-IP only)
   - BIG-IQ Cloud
   - Cisco APIC
- - Supported Options
+ - [Supported Options](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/blob/develop/OPTIONS.md)
  - Troubleshooting
