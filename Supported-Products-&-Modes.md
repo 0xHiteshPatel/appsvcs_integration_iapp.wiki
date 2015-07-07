@@ -36,9 +36,9 @@ Supported modes and other information is detailed in the table below:
  <tr>
   <td>4</td>
   <td>VMware NSX</td>
-  <td>In Progress</td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>Available</td>
+  <td>v0.3(007)_006</td>
+  <td>BIG-IP 11.5.0<br>BIG-IQ 4.5<br>NSX Manager</td>
+  <td>No</td>
  </tr>
 </table>
