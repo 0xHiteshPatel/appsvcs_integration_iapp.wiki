@@ -13,7 +13,7 @@ Supported modes and other information is detailed in the table below:
   <td>1</td>
   <td>BIG-IP Standalone</td>
   <td>Available</td>
-  <td>v0.3_001</td>
+  <td>v0.3(001)_001</td>
   <td>BIG-IP 11.5.0</td>
   <td>In Progress</td>
  </tr>
@@ -21,7 +21,7 @@ Supported modes and other information is detailed in the table below:
   <td>2</td>
   <td>BIG-IQ Cloud</td>
   <td>Available</td>
-  <td>v0.3_001</td>
+  <td>v0.3(001)_001</td>
   <td>BIG-IP 11.5.0<br>BIG-IQ 4.5</td>
   <td>In Progress</td>
  </tr>
@@ -29,7 +29,7 @@ Supported modes and other information is detailed in the table below:
   <td>3</td>
   <td>Cisco APIC</td>
   <td>Available</td>
-  <td>v0.3_001</td>
+  <td>v0.3(001)_001</td>
   <td>BIG-IP 11.5.0<br>BIG-IQ 4.5 (Early Access Feature)<br>Cisco APIC FCS+6</td>
   <td>Yes</td>
  </tr>
