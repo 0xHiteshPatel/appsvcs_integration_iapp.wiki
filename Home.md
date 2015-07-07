@@ -8,7 +8,7 @@ The iApp supports multiple modes of operation:
  - **[released]** Standalone: Used to automate L4-7 service deployment driven by BIG-IP
  - **[released]** BIG-IQ: Used to automate L4-7 service deployment driven by BIG-IQ Cloud
  - **[released]** Cisco APIC: Used to automate L4-7 Service Graphs from [Cisco Systems APIC Controller](http://www.cisco.com/c/en/us/products/cloud-systems-management/application-policy-infrastructure-controller-apic/index.html)
- - **[pending]** VMware NSX: Used to automate L4-7 Service Insertion from [VMware NSX](http://www.vmware.com/products/nsx)
+ - **[released]** VMware NSX: Used to automate L4-7 Service Insertion from [VMware NSX](http://www.vmware.com/products/nsx)
 
 This repository utilizes GitFlow.  As a result of this the most up to date code lives in the [develop](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/tree/develop) branch.  As the template matures and end-to-end testing is completed new releases will be branched into a specific release and merged into the [master](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/tree/master) branch.
 
