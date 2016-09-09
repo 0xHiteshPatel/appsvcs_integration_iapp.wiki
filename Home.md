@@ -22,7 +22,7 @@ Please use the [GitHub Issues](https://github.com/0xHiteshPatel/appsvcs_integrat
  - [Supported Products & Modes](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/wiki/Supported-Products-&-Modes)
  - Installation
   - [Standalone (BIG-IP only)](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/releases/download/v1.0_001/appsvcs_lab_guide_v1.0.pdf)
-  - [iWokflow](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/releases/download/v1.0_001/appsvcs_lab_guide_v1.0.pdf)
+  - [iWorkflow](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/releases/download/v1.0_001/appsvcs_lab_guide_v1.0.pdf)
   - Cisco APIC
  - [Supported Options](https://github.com/0xHiteshPatel/appsvcs_integration_iapp/blob/develop/OPTIONS.md)
  - Troubleshooting
